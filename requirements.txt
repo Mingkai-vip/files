@@ -1,0 +1,5 @@
+openai>=1.50
+backoff>=2.2
+tiktoken>=0.7
+requests>=2.32
+tavily-python>=0.7
